@@ -1,0 +1,10 @@
+git init
+git status
+git clone 
+git remote -v 
+git chechkout -b dev
+git push
+git pull
+git fetch
+git remote set-url origin 
+
