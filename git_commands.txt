@@ -7,5 +7,4 @@ git push
 git pull
 git fetch
 git remote set-url origin 
-git add
-git commit -m "message"
+
