@@ -5,3 +5,6 @@ git commit -m
 git log
 git log --oneline
 git log --oneline --pretty
+git revert
+
+
