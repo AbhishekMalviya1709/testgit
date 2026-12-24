@@ -18,4 +18,5 @@ git checkout mastergit
 git pull
 git push origin master
 git clone
+git merge
 
