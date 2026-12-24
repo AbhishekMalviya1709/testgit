@@ -6,7 +6,5 @@ git log
 git log --oneline
 git log --oneline --pretty
 git revert
-git chechkout -b dev
-git checkout master
 
 
